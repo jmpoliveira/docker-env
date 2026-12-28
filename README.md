@@ -82,7 +82,7 @@ Edit `.env` (see [.env.example](.env.example) for all variables):
 | Variable | Default | Description |
 |---|---|---|
 | `COMPOSE_PROFILES` | `llm,vector,observability` | Profiles to start |
-| `OLLAMA_MODELS_TO_PULL` | `qwen3:8b nomic-embed-text` | Space-separated list of models pulled on startup |
+| `OLLAMA_MODELS_TO_PULL` | `qwen3:8b nomic-embed-text bge-m3` | Space-separated list of models pulled on startup |
 | `OLLAMA_NUM_PARALLEL` | `2` | Concurrent requests per loaded model |
 | `OLLAMA_MAX_LOADED_MODELS` | `2` | Models kept in memory at once |
 | `OLLAMA_KEEP_ALIVE` | `30m` | How long an idle model stays loaded |

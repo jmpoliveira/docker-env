@@ -9,6 +9,8 @@ breaking change.
 ## [Unreleased]
 
 ### Added
+- `bge-m3` (multilingual embeddings, about 1.2 GB) in the default models and in
+  LiteLLM as `ollama/bge-m3`. Used by rag-ingestion-service.
 - Optional Azure Monitor export: `docker-compose.azure.yml` adds a `traces/azure`
   pipeline (`config/otel-collector/azure-monitor.yaml`, exporter `azure_monitor`)
   that sends traces to Application Insights, and so to Microsoft Foundry.
