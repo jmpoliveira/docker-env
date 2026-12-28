@@ -40,8 +40,8 @@ Ready-to-copy file: [consumer.env.example](../consumer.env.example).
 - **Models:** LiteLLM exposes every Ollama model as `ollama/<name>`, for
   example `ollama/qwen3:8b`. The model must be listed in
   `OLLAMA_MODELS_TO_PULL` (or pulled with `make pull`). Embedding models
-  must also be listed by name in `config/litellm/config.yaml`; only
-  `ollama/nomic-embed-text` is configured today.
+  must also be listed by name in `config/litellm/config.yaml`;
+  `ollama/nomic-embed-text` and `ollama/bge-m3` are configured today.
 - **Postgres:** the `vector` extension is created in the default database on
   first start. Each project should use its own database or schema.
 - **Redis:** use a key prefix (or a separate DB number) per project.

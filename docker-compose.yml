@@ -39,7 +39,7 @@ services:
         condition: service_healthy
     environment:
       OLLAMA_HOST: http://ollama:11434
-      OLLAMA_MODELS_TO_PULL: ${OLLAMA_MODELS_TO_PULL:-qwen3:8b nomic-embed-text}
+      OLLAMA_MODELS_TO_PULL: ${OLLAMA_MODELS_TO_PULL:-qwen3:8b nomic-embed-text bge-m3}
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
